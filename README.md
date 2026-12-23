@@ -5,6 +5,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Merged | Repository | Pull request | What it does |
 | --- | --- | --- | --- |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#2313](https://github.com/TelegramMessenger/Loom/pull/2313) | Fixes 7 SVG rendering bugs: gradients, clip paths, group opacity and stretched strokes |
+| Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#2539](https://github.com/TelegramMessenger/Loom/pull/2539) | Makes the GPUI renderer work out animations itself: up to 24% fewer CPU instructions per frame, and one crash fixed |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
