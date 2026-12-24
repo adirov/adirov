@@ -18,6 +18,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3413](https://github.com/TelegramMessenger/telegram-macos/pull/3413) | Tests the wallet engine on Linux and builds the same library on every machine |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3206](https://github.com/TelegramMessenger/Loom/pull/3206) | Writes numbers, durations and file sizes with 66 to 98% fewer CPU instructions, with the same text |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3455](https://github.com/TelegramMessenger/telegram-macos/pull/3455) | Runs the first 78 interface tests of the app on Linux and Windows |
+| Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3313](https://github.com/TelegramMessenger/Loom/pull/3313) | Brings the text editor of the message field to Linux and Windows, with its editing code shared with macOS |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
