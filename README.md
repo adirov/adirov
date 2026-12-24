@@ -15,6 +15,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3343](https://github.com/TelegramMessenger/telegram-macos/pull/3343) | Lays out bubble text, link previews, rich messages and media captions in code that also builds on Linux |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3387](https://github.com/TelegramMessenger/telegram-macos/pull/3387) | Builds and tests on Linux the part of the app that reads the data for its screens from Telegram's engine |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3400](https://github.com/TelegramMessenger/telegram-macos/pull/3400) | Runs the 282 tests of the package behind the app's screens on Linux and Windows |
+| Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3413](https://github.com/TelegramMessenger/telegram-macos/pull/3413) | Tests the wallet engine on Linux and builds the same library on every machine |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
