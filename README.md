@@ -9,6 +9,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#2741](https://github.com/TelegramMessenger/Loom/pull/2741) | Lays out tabs, underlines and strikethroughs on Linux and Windows as on macOS, for text in both directions |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3060](https://github.com/TelegramMessenger/Loom/pull/3060) | Moves the text layout system of the app to shared code that runs on macOS, Linux and Windows |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3147](https://github.com/TelegramMessenger/telegram-macos/pull/3147) | Records voice messages with real Opus on Linux, using the app's own recorder code |
+| Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3194](https://github.com/TelegramMessenger/telegram-macos/pull/3194) | Lays out photo captions, live story comments and profile descriptions in code that also builds on Linux |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
