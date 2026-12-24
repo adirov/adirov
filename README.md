@@ -11,6 +11,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3147](https://github.com/TelegramMessenger/telegram-macos/pull/3147) | Records voice messages with real Opus on Linux, using the app's own recorder code |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3194](https://github.com/TelegramMessenger/telegram-macos/pull/3194) | Lays out photo captions, live story comments and profile descriptions in code that also builds on Linux |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3205](https://github.com/TelegramMessenger/telegram-macos/pull/3205) | Selects message text in code that also builds on Linux |
+| Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3214](https://github.com/TelegramMessenger/telegram-macos/pull/3214) | Lays out message reactions in code that also builds on Linux |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
