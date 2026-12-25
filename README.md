@@ -35,6 +35,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3538](https://github.com/TelegramMessenger/Loom/pull/3538) | Opens a chat with a shorter first frame: 27% fewer CPU instructions when it slides in over the chat list, with the same pictures |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3798](https://github.com/TelegramMessenger/telegram-macos/pull/3798) | Shares the search for a mention and the rule for forwarding between the apps, with tests |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3880](https://github.com/TelegramMessenger/telegram-macos/pull/3880) | Tests the actions and data that the Mac, Linux and Windows apps share, with 36 tests |
+| Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3583](https://github.com/TelegramMessenger/Loom/pull/3583) | Moves hidden text in the message field, the editor and article previews on Linux and Windows, as on the Mac |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
