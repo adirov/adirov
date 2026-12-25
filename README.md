@@ -38,6 +38,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3583](https://github.com/TelegramMessenger/Loom/pull/3583) | Moves hidden text in the message field, the editor and article previews on Linux and Windows, as on the Mac |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3582](https://github.com/TelegramMessenger/Loom/pull/3582) | Shows the amount, the rate and the button title on the Wallet send screen on Linux and Windows |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3625](https://github.com/TelegramMessenger/Loom/pull/3625) | Removes engine code that nothing called and two old sample programs, 15,493 lines |
+| Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#4019](https://github.com/TelegramMessenger/telegram-macos/pull/4019) | Opens the share window on Linux and Windows, with topics, mentions and emoji, from the code of the Mac app |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
