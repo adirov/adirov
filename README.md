@@ -22,6 +22,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [3ca7993](https://github.com/TelegramMessenger/Loom/commit/3ca79935) | Brings text in containers and pictures, protected documents and layout direction of hosted views to Linux and Windows |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [2c4a5fe](https://github.com/TelegramMessenger/Loom/commit/2c4a5feb) | Brings the app's text menu and copying with formatting to Linux and Windows |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [add175b](https://github.com/TelegramMessenger/Loom/commit/add175bc) | Brings pointer state, glyph masks and accessibility hooks to Linux and Windows, and fixes seven faults the app's tests found |
+| Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3379](https://github.com/TelegramMessenger/Loom/pull/3379) | Brings window overlays, the app's effects and the hand-off of native views to Linux and Windows |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
