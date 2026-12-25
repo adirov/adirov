@@ -24,6 +24,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [add175b](https://github.com/TelegramMessenger/Loom/commit/add175bc) | Brings pointer state, glyph masks and accessibility hooks to Linux and Windows, and fixes seven faults the app's tests found |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3379](https://github.com/TelegramMessenger/Loom/pull/3379) | Brings window overlays, the app's effects and the hand-off of native views to Linux and Windows |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3480](https://github.com/TelegramMessenger/telegram-macos/pull/3480) | Brings the passcode lock and its encrypted key storage to Linux and Windows |
+| Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3695](https://github.com/TelegramMessenger/telegram-macos/pull/3695) | Builds the wallet core, with its encrypted secrets, for Linux |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
