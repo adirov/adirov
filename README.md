@@ -33,6 +33,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3784](https://github.com/TelegramMessenger/telegram-macos/pull/3784) | Builds the wallet's data for its screens on Linux, with its first tests |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3516](https://github.com/TelegramMessenger/Loom/pull/3516) | Keeps animations, timers, media, particles and 3D scenes going in elements that the app draws in a layer of its own on Linux and Windows |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3538](https://github.com/TelegramMessenger/Loom/pull/3538) | Opens a chat with a shorter first frame: 27% fewer CPU instructions when it slides in over the chat list, with the same pictures |
+| Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3798](https://github.com/TelegramMessenger/telegram-macos/pull/3798) | Shares the search for a mention and the rule for forwarding between the apps, with tests |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
