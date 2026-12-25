@@ -40,6 +40,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3625](https://github.com/TelegramMessenger/Loom/pull/3625) | Removes engine code that nothing called and two old sample programs, 15,493 lines |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#4019](https://github.com/TelegramMessenger/telegram-macos/pull/4019) | Opens the share window on Linux and Windows, with topics, mentions and emoji, from the code of the Mac app |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#4025](https://github.com/TelegramMessenger/telegram-macos/pull/4025) | Builds the wallet screens on Linux and Windows from the files of the Mac app, with 93 tests |
+| Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3669](https://github.com/TelegramMessenger/Loom/pull/3669) | Shaders read another view on Linux and Windows, so the Wallet sticker and the diamond's glass are drawn as on the Mac |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
