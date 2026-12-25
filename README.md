@@ -27,6 +27,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3695](https://github.com/TelegramMessenger/telegram-macos/pull/3695) | Builds the wallet core, with its encrypted secrets, for Linux |
 | Dec 2026 | [TelegramMessenger/gpui](https://github.com/TelegramMessenger/gpui) | [#2528](https://github.com/TelegramMessenger/gpui/pull/2528) | Draws large photos from their decoded pixels on Apple GPUs, without a second copy in memory |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3719](https://github.com/TelegramMessenger/telegram-macos/pull/3719) | First tests on Linux for the screens of a chat, a channel and Saved Messages |
+| Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3473](https://github.com/TelegramMessenger/Loom/pull/3473) | Lets a chat lift one element out of its document, with its live views, on Linux and Windows as on macOS |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
