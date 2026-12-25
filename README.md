@@ -43,6 +43,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3669](https://github.com/TelegramMessenger/Loom/pull/3669) | Shaders read another view on Linux and Windows, so the Wallet sticker and the diamond's glass are drawn as on the Mac |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#4043](https://github.com/TelegramMessenger/telegram-macos/pull/4043) | The chat opens the calendar, places and poll results itself on every system, without hooks |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#4089](https://github.com/TelegramMessenger/telegram-macos/pull/4089) | The wallet's pages ask the account directly, without an object that every app had to build, 117 lines less |
+| Dec 2026 | [TelegramMessenger/gpui](https://github.com/TelegramMessenger/gpui) | [#2682](https://github.com/TelegramMessenger/gpui/pull/2682) | Text can be dragged out of a window into another program on Linux, Windows and macOS |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
