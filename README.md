@@ -30,6 +30,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3473](https://github.com/TelegramMessenger/Loom/pull/3473) | Lets a chat lift one element out of its document, with its live views, on Linux and Windows as on macOS |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3696](https://github.com/TelegramMessenger/telegram-macos/pull/3696) | Keeps the Swift compiler for Windows from crashing on the backend of the app |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3426](https://github.com/TelegramMessenger/Loom/pull/3426) | Tests and checks Telegram's screens with 37 to 41% fewer CPU instructions, with the same results |
+| Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#3784](https://github.com/TelegramMessenger/telegram-macos/pull/3784) | Builds the wallet's data for its screens on Linux, with its first tests |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
