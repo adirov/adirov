@@ -53,6 +53,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#4195](https://github.com/TelegramMessenger/telegram-macos/pull/4195) | The window for sending photos and files works with the chat itself on every system, without an adapter and 11 hooks, 265 lines less |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3795](https://github.com/TelegramMessenger/Loom/pull/3795) | A game can capture the mouse and turn its camera in a Wayland session |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#4218](https://github.com/TelegramMessenger/telegram-macos/pull/4218) | A chat opens polls, checklists, receipts, proxies and exports by the name of the page on every system, without hooks |
+| Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#4227](https://github.com/TelegramMessenger/telegram-macos/pull/4227) | The gift, Stars and payment pages answer their own requests, without eight protocols in between, 410 lines less |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
