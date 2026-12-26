@@ -49,6 +49,7 @@ My code is merged into [**Loom**](https://github.com/TelegramMessenger/Loom), Te
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3774](https://github.com/TelegramMessenger/Loom/pull/3774) | Selected text can be dragged into other programs on Linux and Windows |
 | Dec 2026 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | [#4174](https://github.com/TelegramMessenger/telegram-macos/pull/4174) | The chat opens gifts, wallpapers and dates by name on every system, and six types that existed twice are gone, 124 lines less |
 | Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3788](https://github.com/TelegramMessenger/Loom/pull/3788) | A click on hidden text in a gift card shows the text on Linux and Windows |
+| Dec 2026 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | [#3793](https://github.com/TelegramMessenger/Loom/pull/3793) | Both physics engines share one set of rules for sleeping bodies, and a slow motor no longer falls asleep |
 <!-- Add a new merged pull request as a row above this line. -->
 
 <a href="https://github.com/TelegramMessenger/Loom/pull/2313"><img src="images/loom-2313.png" width="600" alt="SVG drawings in LoomDesktop before and after pull request 2313"></a>
